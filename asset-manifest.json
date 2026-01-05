@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lru_cache/static/css/main.4db90b38.css",
+    "main.js": "/lru_cache/static/js/main.6ff0a8e2.js",
+    "static/js/453.20359781.chunk.js": "/lru_cache/static/js/453.20359781.chunk.js",
+    "index.html": "/lru_cache/index.html",
+    "main.4db90b38.css.map": "/lru_cache/static/css/main.4db90b38.css.map",
+    "main.6ff0a8e2.js.map": "/lru_cache/static/js/main.6ff0a8e2.js.map",
+    "453.20359781.chunk.js.map": "/lru_cache/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4db90b38.css",
+    "static/js/main.6ff0a8e2.js"
+  ]
+}
